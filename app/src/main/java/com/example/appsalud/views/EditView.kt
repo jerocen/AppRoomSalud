@@ -12,7 +12,8 @@ import com.example.appsalud.components.MainTopBar
 import com.example.appsalud.viewModel.SaludViewModel
 
 @Composable
-fun EditView(navController: NavController, viewModel: SaludViewModel, id: Long) {
+fun EditView(navController: NavController, viewModel: SaludViewModel, id: Long)
+{
     val registros by viewModel.registros.collectAsState()
     val registro = registros.find { it.id == id }
 
@@ -25,7 +26,8 @@ fun EditView(navController: NavController, viewModel: SaludViewModel, id: Long) 
                 inicial = registro,
                 textoBoton = "Modificar",
                 modifier = Modifier.padding(padding)
-            ) { sis, dia, glucosa, oxigenacion ->
+            )
+            { sis, dia, glucosa, oxigenacion ->
                 viewModel.actualizar(
                     registro.copy(
                         presionSistolica = sis,

@@ -61,7 +61,8 @@ fun OnBoardingView(navController: NavController)
         modifier = Modifier.fillMaxSize(),
         color = Color.White,
         contentColor = Color.Black
-    ) {
+    )
+    {
         Column(
             modifier = Modifier
                 .fillMaxSize()
@@ -130,7 +131,7 @@ fun OnBoardingView(navController: NavController)
                 horizontalArrangement = Arrangement.SpaceBetween,
                 verticalAlignment = Alignment.CenterVertically
             ) {
-                if (pagerState.currentPage < items.lastIndex)
+                if(pagerState.currentPage < items.lastIndex)
                 {
                     TextButton(
                         onClick = {

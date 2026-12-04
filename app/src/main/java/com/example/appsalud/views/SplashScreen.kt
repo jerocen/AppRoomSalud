@@ -32,7 +32,7 @@ fun SplashScreen(navController: NavController)
 
     LaunchedEffect(Unit)
     {
-        delay(2000L)
+        delay(1200L)
         val destination = if (isBoardingCompleted) "Home" else "OnBoarding"
 
         navController.navigate(destination)

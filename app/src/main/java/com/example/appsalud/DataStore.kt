@@ -11,8 +11,10 @@ import kotlinx.coroutines.flow.map
 
 private val Context.dataStore: DataStore<Preferences> by preferencesDataStore(name = "storeBoarding")
 
-class StoreBoarding(private val context: Context) {
-    companion object {
+class StoreBoarding(private val context: Context)
+{
+    companion object
+    {
         val STORE_BOARD = booleanPreferencesKey("store_board")
     }
 
@@ -21,7 +23,8 @@ class StoreBoarding(private val context: Context) {
             preferences[STORE_BOARD] ?: false
         }
 
-    suspend fun saveBoarding(value: Boolean) {
+    suspend fun saveBoarding(value: Boolean)
+    {
         context.dataStore.edit { preferences ->
             preferences[STORE_BOARD] = value
         }

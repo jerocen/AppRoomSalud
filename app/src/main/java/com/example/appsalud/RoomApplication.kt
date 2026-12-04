@@ -7,7 +7,8 @@ import dagger.hilt.android.HiltAndroidApp
 @HiltAndroidApp
 class RoomApplication : Application()
 {
-    override fun onCreate() {
+    override fun onCreate()
+    {
         val previo = Thread.getDefaultUncaughtExceptionHandler()
         Thread.setDefaultUncaughtExceptionHandler { hilo, error ->
             Log.e("ERROR_APP", "Fallo fatal:", error)
