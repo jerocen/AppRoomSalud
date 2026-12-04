@@ -3,6 +3,7 @@ package com.example.appsalud.di
 import android.content.Context
 import androidx.room.Room
 import com.example.appsalud.room.SaludDatabase
+import com.example.appsalud.room.SaludDatabaseDao
 import dagger.Module
 import dagger.Provides
 import dagger.hilt.InstallIn
@@ -16,7 +17,7 @@ object AppModule
 {
     @Singleton
     @Provides
-    fun providesSaludDao(saludDatabase: SaludDatabase): SaludDatabase
+    fun providesSaludDao(saludDatabase: SaludDatabase): SaludDatabaseDao
     {
         return saludDatabase.SaludDao()
     }

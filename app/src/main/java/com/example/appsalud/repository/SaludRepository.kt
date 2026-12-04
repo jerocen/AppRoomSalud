@@ -9,13 +9,13 @@ import javax.inject.Inject
 
 class SaludRepository @Inject constructor (private val saludDatabaseDao: SaludDatabaseDao)
 {
-    suspend fun addSalud(crono: Salud) = saludDatabaseDao.insert(crono)
-    suspend fun updateSalud(crono: Salud) = saludDatabaseDao.update(crono)
-    suspend fun deleteSalud(crono: Salud)=saludDatabaseDao.delete(crono)
+    suspend fun addSalud(salud: Salud) = saludDatabaseDao.insert(salud)
+    suspend fun updateSalud(salud: Salud) = saludDatabaseDao.update(salud)
+    suspend fun deleteSalud(salud: Salud)=saludDatabaseDao.delete(salud)
 
     fun getAllSalud(): Flow<List<Salud>> =
-        SaludDatabaseDao.getSalud().flowOn(Dispatchers.IO)
+        saludDatabaseDao.getSalud().flowOn(Dispatchers.IO)
 
     fun getSaludById(id:Long): Flow<Salud> =
-        SaludDatabaseDao.getSaludById(id).flowOn(Dispatchers.IO)
+        saludDatabaseDao.getSaludById(id).flowOn(Dispatchers.IO)
 }

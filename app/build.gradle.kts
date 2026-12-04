@@ -67,4 +67,6 @@ dependencies {
 
     // Swipe
     implementation(libs.swipe)
+    implementation(libs.androidx.compose.material.icons.extended)
+    implementation(libs.androidx.datastore.preferences)
 }
